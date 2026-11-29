@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickQuiz | Online Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">Q</span> QuickQuiz</a>
+    <span class="tagline">Learn something new every day</span>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <p class="eyebrow">KNOWLEDGE CHECK</p>
+      <h1>Test your <span>knowledge.</span></h1>
+      <p class="subtitle">Answer 10 quick questions and see how much you know.</p>
+    </section>
+
+    <section class="quiz-card" id="quizCard" aria-live="polite">
+      <div class="quiz-meta">
+        <span id="questionCounter">Question 1 of 10</span>
+        <span id="answeredCounter">0 answered</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+      <div id="quizContent">
+        <h2 id="questionText">Loading question...</h2>
+        <div class="options" id="optionsContainer"></div>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+        <div class="actions">
+          <button class="btn btn-secondary" id="prevBtn" type="button">← Previous</button>
+          <button class="btn btn-primary" id="nextBtn" type="button">Next →</button>
+        </div>
+      </div>
+
+      <div class="result hidden" id="resultPanel">
+        <div class="result-icon">✓</div>
+        <p class="eyebrow">QUIZ COMPLETED</p>
+        <h2>Your result is ready!</h2>
+        <p class="score" id="scoreText">0 / 10</p>
+        <p id="resultMessage"></p>
+        <button class="btn btn-primary restart-btn" id="restartBtn" type="button">↻ Restart quiz</button>
+      </div>
+    </section>
+    <p class="footnote">Built with HTML, CSS and JavaScript</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
